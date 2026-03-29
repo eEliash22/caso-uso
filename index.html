@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Plantilla de Caso de Uso</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f9f9f9;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    .caso-uso {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      max-width: 800px;
+      margin: auto;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #3498db;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <h1>Plantilla de Caso de Uso</h1>
+  <div class="caso-uso">
+    <label>Nombre del Caso de Uso:</label>
+    <input type="text" placeholder="Ejemplo: Registrar Usuario">
+
+    <label>Actor(es):</label>
+    <input type="text" placeholder="Ejemplo: Usuario, Administrador">
+
+    <label>Descripción:</label>
+    <textarea rows="3" placeholder="Breve descripción del caso de uso"></textarea>
+
+    <label>Precondiciones:</label>
+    <textarea rows="3" placeholder="Condiciones necesarias antes de iniciar"></textarea>
+
+    <label>Flujo Principal:</label>
+    <textarea rows="5" placeholder="Pasos principales del caso de uso"></textarea>
+
+    <label>Flujos Alternativos:</label>
+    <textarea rows="5" placeholder="Variaciones o excepciones"></textarea>
+
+    <label>Postcondiciones:</label>
+    <textarea rows="3" placeholder="Estado final tras ejecutar el caso de uso"></textarea>
+
+    <button onclick="window.print()">Imprimir en PDF</button>
+  </div>
+</body>
+</html>
